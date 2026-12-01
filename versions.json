@@ -49,7 +49,7 @@
   },
   "ntirpc": {
     "repo": "https://github.com/derekbit/ntirpc.git",
-    "commit": "0e4b40729db1f7e4edbaca51070e620f90490646",
+    "commit": "8970c74aa938cafadbc92cd938f46d9d3e55201e",
     "tag": "v15.2",
     "description": "ntirpc is a new transport-agnostic RPC library that is being developed as part of the NFS-Ganesha project."
   },
