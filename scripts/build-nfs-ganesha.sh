@@ -41,9 +41,18 @@ git -C src/libntirpc submodule update --init --recursive
 # Build and install
 export CC="/usr/bin/gcc-14" CXX="/usr/bin/g++-14"
 mkdir -p /usr/local
+EXTRA_CMAKE_ARGS=()
+if [ -f /usr/local/lib64/libjemalloc.so ]; then
+    EXTRA_CMAKE_ARGS+=(
+        -DALLOCATOR=jemalloc
+        -DCMAKE_EXE_LINKER_FLAGS="-L/usr/local/lib64 -Wl,--no-as-needed -ljemalloc -Wl,--as-needed"
+        -DCMAKE_SHARED_LINKER_FLAGS="-L/usr/local/lib64 -Wl,--no-as-needed -ljemalloc -Wl,--as-needed"
+    )
+fi
 # CMAKE_POLICY_VERSION_MINIMUM is used to ensure compatibility with CMake 3.5 and above
 cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
       -DCMAKE_BUILD_TYPE=Release -DBUILD_CONFIG=vfs_only \
+      "${EXTRA_CMAKE_ARGS[@]}" \
       -DUSE_DBUS=OFF -DUSE_NLM=OFF -DUSE_RQUOTA=OFF -DUSE_9P=OFF -D_MSPAC_SUPPORT=OFF -DRPCBIND=OFF \
       -DUSE_RADOS_RECOV=OFF -DRADOS_URLS=OFF -DUSE_FSAL_VFS=ON -DUSE_FSAL_XFS=OFF \
       -DUSE_FSAL_PROXY_V4=OFF -DUSE_FSAL_PROXY_V3=OFF -DUSE_FSAL_LUSTRE=OFF -DUSE_FSAL_LIZARDFS=OFF \

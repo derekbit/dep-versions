@@ -42,16 +42,22 @@
     "description": "libnvme is a library for managing NVMe devices."
   },
   "nfs-ganesha": {
-    "repo": "https://github.com/rancher/nfs-ganesha.git",
-    "commit": "d7398d6c4014fc515007ddc76816ffe66ad6dc1c",
+    "repo": "https://github.com/derekbit/nfs-ganesha.git",
+    "commit": "5f922bec9202f5d4bf2796e52fa073e385fb4f49",
     "tag": "v15.2.0+2",
     "description": "NFS-Ganesha is an NFSv3,v4,v4.1 fileserver that runs inside the longhorn-shared-manager pod."
   },
   "ntirpc": {
-    "repo": "https://github.com/nfs-ganesha/ntirpc.git",
-    "commit": "24a7d5fca4c2e3e3cc8bb94bc301d8c2a40677a8",
+    "repo": "https://github.com/derekbit/ntirpc.git",
+    "commit": "d0a44764615bc10b23fb30edf7be9bf4fa537e75",
     "tag": "v15.2",
     "description": "ntirpc is a new transport-agnostic RPC library that is being developed as part of the NFS-Ganesha project."
+  },
+  "jemalloc": {
+    "repo": "https://github.com/jemalloc/jemalloc.git",
+    "commit": "54eaed1d8b56b1aa528be3bdd1877e59c56fa90c",
+    "tag": "5.3.0",
+    "description": "jemalloc is a general purpose malloc(3) implementation that emphasizes fragmentation avoidance and scalable concurrency support."
   },
   "libqcow": {
     "repo": "https://github.com/longhorn/libqcow.git",
