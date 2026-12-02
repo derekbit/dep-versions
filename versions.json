@@ -43,13 +43,13 @@
   },
   "nfs-ganesha": {
     "repo": "https://github.com/derekbit/nfs-ganesha.git",
-    "commit": "1f557c3885c426fb28b115cafc22470267441302",
+    "commit": "04b9b706823653c31dbb01dbbf8b046d0afee606",
     "tag": "v15.2.0+2",
     "description": "NFS-Ganesha is an NFSv3,v4,v4.1 fileserver that runs inside the longhorn-shared-manager pod."
   },
   "ntirpc": {
     "repo": "https://github.com/derekbit/ntirpc.git",
-    "commit": "8970c74aa938cafadbc92cd938f46d9d3e55201e",
+    "commit": "dbdec195054e2cdd82b27883755dd9fb5c194275",
     "tag": "v15.2",
     "description": "ntirpc is a new transport-agnostic RPC library that is being developed as part of the NFS-Ganesha project."
   },
